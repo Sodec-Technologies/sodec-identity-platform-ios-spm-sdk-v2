@@ -15,6 +15,17 @@
 - (id)init;
 
 @property (nonatomic, assign) BOOL debuggable;
+// SIPMI-81: Cihaz güvenliği kontrolleri entegrasyonda belirlenir; sunucudan (api/Login/Start) değiştirilemez.
+/**
+ * YES (varsayılan): debug/geliştirme profili, Apple Development imzası veya bağlı debugger varsa KYC reddedilir.
+ * Release'te YES kalmalıdır. @c applyAndSaveChanges ile uygulanır.
+ */
+@property (nonatomic, assign) BOOL checkApplicationInDebugMode;
+/**
+ * YES (varsayılan): App Store / TestFlight dışı kurulumda (Xcode, Enterprise, Ad-Hoc) KYC reddedilir.
+ * Release'te YES kalmalıdır. @c applyAndSaveChanges ile uygulanır.
+ */
+@property (nonatomic, assign) BOOL checkInstallerVerified;
 @property (strong, nonatomic, readwrite) NSString *language;
 @property (strong, nonatomic, readwrite) NSString *introImageName;
 /**

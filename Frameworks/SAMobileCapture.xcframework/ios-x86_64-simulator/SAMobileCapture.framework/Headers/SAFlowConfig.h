@@ -55,6 +55,8 @@ extern NSString * const SAFlowConfigDocumentTypeTemporaryProtection;
 @property (nonatomic, nullable, strong)  NSNumber  *checkOviOnNfcFail;
 @property (nonatomic, assign)            CGFloat    identityFaceMaskThreshold;
 @property (nonatomic, nullable, strong)  NSNumber  *autoConfirmWithoutSecurityItems;
+@property (nonatomic, nullable, strong)  NSNumber  *checkApplicationInDebugMode;
+@property (nonatomic, nullable, strong)  NSNumber  *checkInstallerVerified;
 
 + (nullable SAFlowConfigGlobal *)fromDictionary:(nullable NSDictionary *)dict;
 
@@ -114,6 +116,10 @@ extern NSString * const SAFlowConfigDocumentTypeTemporaryProtection;
 @property (nonatomic, nullable, strong)  NSNumber *checkMaskForEveryFace;
 @property (nonatomic, assign)            NSInteger maxAttempts;
 @property (nonatomic, assign)            NSInteger maxFaceVerifyAttempts;
+/// SIPMI-89: Sunucu yönetimli aktif hareketler; activeChallengeCount yoksa eski davranış.
+@property (nonatomic, nullable, strong)  NSNumber *activeChallengeCount;
+@property (nonatomic, nullable, copy)    NSArray<NSString *> *activeChallenges;
+@property (nonatomic, nullable, strong)  NSNumber *challengeTimeoutSeconds;
 
 + (nullable SAFlowConfigStepLiveness *)fromDictionary:(nullable NSDictionary *)dict;
 

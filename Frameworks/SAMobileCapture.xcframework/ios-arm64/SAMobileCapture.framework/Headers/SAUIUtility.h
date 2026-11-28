@@ -26,6 +26,9 @@ NS_ASSUME_NONNULL_BEGIN
 + (CGFloat)getStatusBarHeight;
 + (BOOL)isBottomBackgroundAvailable;
 + (CGFloat)getBottomBackgroundHeight;
+/// SIPMI-87: Ekranın altına Sodec imzası (gri, yarı saydam kuş simgesi + "Sodec Technologies") için ayrılan saydam şerit.
+/// getBottomBackgroundHeight bu yüksekliği içerir; Auto Layout ekranları için additionalSafeAreaInsets ile ayrılır.
++ (void)installBrandFooterInViewController:(UIViewController *)viewController;
 + (void)setInterfaceOrientationToPortrait;
 + (void)setInterfaceOrientationToLandscape;
 + (void)setUserInterfaceStyleToLight:(UIView *)view;

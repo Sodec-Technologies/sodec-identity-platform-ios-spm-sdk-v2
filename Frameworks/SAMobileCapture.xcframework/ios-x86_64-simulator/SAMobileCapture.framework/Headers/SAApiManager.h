@@ -25,6 +25,7 @@
 #import <SAMobileCapture/SADefineVerificationResult.h>
 #import <SAMobileCapture/SADefineVideo.h>
 #import <SAMobileCapture/SAFlowCreator.h>
+#import <SAMobileCapture/SASSLCertificates.h>
 
 @class SACustomerVerification;
 @class SAFlowConfig;
@@ -83,6 +84,12 @@ NS_ASSUME_NONNULL_BEGIN
               withSubscriptionKey:(NSString *)subscriptionKey
                       withTimeout:(NSTimeInterval)timeout;
 
+/// SIPMI-88: SSL pinning ile başlatır; pinler tüm SDK istekleri için geçerli olur.
+- (instancetype)initWithBaseUrl:(NSString *)baseUrl
+               withSubscriptionId:(NSString *)subscriptionId
+              withSubscriptionKey:(NSString *)subscriptionKey
+              withSSLCertificates:(nullable SASSLCertificates *)sslCertificates;
+
 // ---------------------------------------------------------------------------
 // MARK: - SDK configuration properties
 // ---------------------------------------------------------------------------
@@ -91,6 +98,8 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic, strong, readonly)  NSString              *subscriptionId;
 @property (nonatomic, strong, readonly)  NSString              *subscriptionKey;
 @property (nonatomic, assign, readwrite) NSTimeInterval         timeout;
+/// SIPMI-88: SSL pinning listesi; atandığı anda tüm SDK istekleri için geçerli olur. nil: pinning yok.
+@property (nonatomic, strong, nullable, readwrite) SASSLCertificates *sslCertificates;
 @property (nonatomic, copy,   readwrite) NSString              *scenario;
 @property (nonatomic, assign, readwrite) BOOL                   showServiceErrors;
 @property (nonatomic, assign, readwrite) SAProcessReturnType    processReturnType;
@@ -139,6 +148,10 @@ NS_ASSUME_NONNULL_BEGIN
 
 // --- Liveness / selfie ---
 @property (nonatomic, assign, readwrite) BOOL                   supportHeadTurningForActiveLivenessDetection;
+/// SIPMI-89: Sunucudan gelen aktif hareket ayarları. activeChallengeCountForLiveness nil ise eski davranış.
+@property (nonatomic, strong, readwrite, nullable) NSNumber     *activeChallengeCountForLiveness;
+@property (nonatomic, copy, readwrite, nullable) NSArray<NSString *> *activeChallengesForLiveness;
+@property (nonatomic, strong, readwrite, nullable) NSNumber     *challengeTimeoutSecondsForLiveness;
 @property (nonatomic, assign, readwrite) BOOL                   enableMaskDetection;
 @property (nonatomic, assign, readwrite) BOOL                   checkMaskForEveryFace;
 @property (nonatomic, assign, readwrite) NSInteger              maxCountOfAttemptsForLiveness;
@@ -176,6 +189,20 @@ NS_ASSUME_NONNULL_BEGIN
  * @c SAVerificationResultModeReject: hard rejection with a specific message, Discover hidden.
  */
 @property (nonatomic, assign, readwrite) SAVerificationResultMode verificationResultMode;
+
+// --- Device security (SIPMI-53, Android parity) ---
+// SIPMI-81: Kaynak uyumluluğu için korunur (varsayılan YES). Kontrol SAConfig VE bu değer YES ise çalışır; NO verilirse kontrol kapanır.
+// Sunucu (api/Login/Start global.*) bu değerleri artık değiştiremez.
+
+/**
+ * @deprecated @c SAConfigManager.checkApplicationInDebugMode kullanın. Kontrol, @c SAConfig değeri ile bu değer birlikte YES ise çalışır (Android ile aynı).
+ */
+@property (nonatomic, assign, readwrite) BOOL                   checkApplicationInDebugMode __attribute__((deprecated("SIPMI-81: SAConfigManager.checkApplicationInDebugMode kullanın")));
+
+/**
+ * @deprecated @c SAConfigManager.checkInstallerVerified kullanın. Kontrol, @c SAConfig değeri ile bu değer birlikte YES ise çalışır (Android ile aynı).
+ */
+@property (nonatomic, assign, readwrite) BOOL                   checkInstallerVerified __attribute__((deprecated("SIPMI-81: SAConfigManager.checkInstallerVerified kullanın")));
 
 // ---------------------------------------------------------------------------
 // MARK: - Flow configuration precedence
@@ -287,7 +314,7 @@ NS_ASSUME_NONNULL_BEGIN
 /**
  * Applies non-nil/non-zero values from the api/Login/Start V3 response to SAApiManager properties.
  * Only behavioral properties are overridden; UI/branding settings remain under client control.
- * Android-only fields (readTimeoutMs, checkApplicationInDebugMode, etc.) are ignored on iOS.
+ * Android-only fields (readTimeoutMs, etc.) are ignored on iOS.
  */
 - (void)applyServiceConfig:(SAFlowConfig *)config;
 

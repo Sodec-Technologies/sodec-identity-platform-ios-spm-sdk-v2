@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/SAMobileCapture.framework/Assets.car</key>
 		<data>
-		ilauD/VmR1dYa05G2em8/OwWnjI=
+		UPCfqw+xwNs3zbBgog2stEXXWXw=
 		</data>
 		<key>ios-arm64/SAMobileCapture.framework/FBLPromises_Privacy.bundle/Info.plist</key>
 		<data>
@@ -106,7 +106,7 @@
 		</data>
 		<key>ios-arm64/SAMobileCapture.framework/Headers/SAApiManager.h</key>
 		<data>
-		FcLhvCYySa9JK0asPB0FTCv8QOM=
+		GzA6XjtMkkhGJ5IAgghFq0/6lbY=
 		</data>
 		<key>ios-arm64/SAMobileCapture.framework/Headers/SABiometricVerification.h</key>
 		<data>
@@ -150,11 +150,11 @@
 		</data>
 		<key>ios-arm64/SAMobileCapture.framework/Headers/SAConfig.h</key>
 		<data>
-		XbcI5RWc2Bjs+cEo0rr5CxajFec=
+		oEDIqHHzgbR3wJ0TgU/87wstt10=
 		</data>
 		<key>ios-arm64/SAMobileCapture.framework/Headers/SAConfigManager.h</key>
 		<data>
-		mwef0KHE7ZRovthoVNwzdpJXxuw=
+		ilmD8hQfmox9T9cvyAiZg/iccMA=
 		</data>
 		<key>ios-arm64/SAMobileCapture.framework/Headers/SAConnection.h</key>
 		<data>
@@ -286,7 +286,7 @@
 		</data>
 		<key>ios-arm64/SAMobileCapture.framework/Headers/SAFlowConfig.h</key>
 		<data>
-		YNCT4yC2a8OyRayoShHbowFzVQI=
+		WR3fzJJ7Ugj683x4COg94eImQ18=
 		</data>
 		<key>ios-arm64/SAMobileCapture.framework/Headers/SAFlowCreator.h</key>
 		<data>
@@ -392,6 +392,10 @@
 		<data>
 		uQmr10zA/kE2T2jWnT1T/PydagU=
 		</data>
+		<key>ios-arm64/SAMobileCapture.framework/Headers/SASSLCertificates.h</key>
+		<data>
+		K2lK9sbBeTiMKQSTmbgi6xxTsjA=
+		</data>
 		<key>ios-arm64/SAMobileCapture.framework/Headers/SAScanConfig.h</key>
 		<data>
 		VIw4YjjE/CxQraojSoKLIoVETPA=
@@ -466,7 +470,7 @@
 		</data>
 		<key>ios-arm64/SAMobileCapture.framework/Headers/SAUIUtility.h</key>
 		<data>
-		+kJGaiRl3o0ZcY1pU8v/2Lj7qSM=
+		3M1vf4HigYrlc0bYwI/CmuJ5kgw=
 		</data>
 		<key>ios-arm64/SAMobileCapture.framework/Headers/SAVerificationResult.h</key>
 		<data>
@@ -498,7 +502,7 @@
 		</data>
 		<key>ios-arm64/SAMobileCapture.framework/Info.plist</key>
 		<data>
-		FuI8ZWtLTKJCjQnQ1DrEnkpe/R8=
+		Or87yBPNF3bF5FJYFCFxLGvkll0=
 		</data>
 		<key>ios-arm64/SAMobileCapture.framework/LatinOCRResources.bundle/Info.plist</key>
 		<data>
@@ -538,7 +542,7 @@
 		</data>
 		<key>ios-arm64/SAMobileCapture.framework/Modules/SAMobileCapture.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		QMNcUus+xD8evOqqqe8k5tTflhc=
+		6J1af5FPi98sgz/zRSk7sh5aUFg=
 		</data>
 		<key>ios-arm64/SAMobileCapture.framework/Modules/SAMobileCapture.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -546,7 +550,7 @@
 		</data>
 		<key>ios-arm64/SAMobileCapture.framework/Modules/SAMobileCapture.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		MgsFikbr04PmPS3KEuKfkipzNBI=
+		Yk+hT3lv6TB3l9Q/Eh/RlxTanRw=
 		</data>
 		<key>ios-arm64/SAMobileCapture.framework/Modules/SAMobileCapture.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
@@ -574,7 +578,7 @@
 		</data>
 		<key>ios-arm64/SAMobileCapture.framework/SAMobileCapture</key>
 		<data>
-		sHUqiTaEkUs4O50kBRodC47OJ+s=
+		9q59fK4nW3eO6IoDZIiZ1mMQPMo=
 		</data>
 		<key>ios-arm64/SAMobileCapture.framework/Shader.fsh</key>
 		<data>
@@ -722,7 +726,7 @@
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Assets.car</key>
 		<data>
-		ilauD/VmR1dYa05G2em8/OwWnjI=
+		UPCfqw+xwNs3zbBgog2stEXXWXw=
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/FBLPromises_Privacy.bundle/Info.plist</key>
 		<data>
@@ -822,7 +826,7 @@
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Headers/SAApiManager.h</key>
 		<data>
-		FcLhvCYySa9JK0asPB0FTCv8QOM=
+		GzA6XjtMkkhGJ5IAgghFq0/6lbY=
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Headers/SABiometricVerification.h</key>
 		<data>
@@ -866,11 +870,11 @@
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Headers/SAConfig.h</key>
 		<data>
-		XbcI5RWc2Bjs+cEo0rr5CxajFec=
+		oEDIqHHzgbR3wJ0TgU/87wstt10=
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Headers/SAConfigManager.h</key>
 		<data>
-		mwef0KHE7ZRovthoVNwzdpJXxuw=
+		ilmD8hQfmox9T9cvyAiZg/iccMA=
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Headers/SAConnection.h</key>
 		<data>
@@ -1002,7 +1006,7 @@
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Headers/SAFlowConfig.h</key>
 		<data>
-		YNCT4yC2a8OyRayoShHbowFzVQI=
+		WR3fzJJ7Ugj683x4COg94eImQ18=
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Headers/SAFlowCreator.h</key>
 		<data>
@@ -1108,6 +1112,10 @@
 		<data>
 		uQmr10zA/kE2T2jWnT1T/PydagU=
 		</data>
+		<key>ios-x86_64-simulator/SAMobileCapture.framework/Headers/SASSLCertificates.h</key>
+		<data>
+		K2lK9sbBeTiMKQSTmbgi6xxTsjA=
+		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Headers/SAScanConfig.h</key>
 		<data>
 		VIw4YjjE/CxQraojSoKLIoVETPA=
@@ -1182,7 +1190,7 @@
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Headers/SAUIUtility.h</key>
 		<data>
-		+kJGaiRl3o0ZcY1pU8v/2Lj7qSM=
+		3M1vf4HigYrlc0bYwI/CmuJ5kgw=
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Headers/SAVerificationResult.h</key>
 		<data>
@@ -1214,7 +1222,7 @@
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Info.plist</key>
 		<data>
-		LFzGTvfnkXZV4PhyQ8AWSIxCpnc=
+		EfFVYZYRNtcNCHEYTazSN+M4W4E=
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/LatinOCRResources.bundle/Info.plist</key>
 		<data>
@@ -1254,7 +1262,7 @@
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Modules/SAMobileCapture.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		S9WFcRIifhcAWH/V+criYAKGrCw=
+		GcNNftLxtZqxjRpvDl1J6YCPOL0=
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Modules/SAMobileCapture.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -1262,7 +1270,7 @@
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Modules/SAMobileCapture.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		ACcvREq4rxY/fBqvXEJBb62sbR8=
+		xyGZ2Z7dWZT7978TJmO6o1UdY5g=
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Modules/SAMobileCapture.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -1290,7 +1298,7 @@
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/SAMobileCapture</key>
 		<data>
-		4nzdxHtqFf8oxxIAe1XUOqHRFFo=
+		/garx9pQeFknPrwwsXtixSFyeFs=
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Shader.fsh</key>
 		<data>
@@ -1302,7 +1310,7 @@
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/_CodeSignature/CodeResources</key>
 		<data>
-		Uwlla3juGRwR3ynzMQp3nMfUWW0=
+		8h7GTQG2+zteqzikQahJg1NCWiA=
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/bwcd.tflite</key>
 		<data>
@@ -1447,7 +1455,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			r5q0ipihF9godC4CMBeO6huDqi7CwNhvzIOD6/6PJZk=
+			Q1Pkyf3uRC5szf45Rl/3F02hpv5hefIJRo00cvoj9u0=
 			</data>
 		</dict>
 		<key>ios-arm64/SAMobileCapture.framework/FBLPromises_Privacy.bundle/Info.plist</key>
@@ -1622,7 +1630,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zGIJ9QV6/aSKiV66wmx9AF/rc1vcDBZo0NSCaSXu7Mg=
+			rSzwXdIg9Je+kdCCGOF/znmK2F4Fi5OGDOnZvLECBtc=
 			</data>
 		</dict>
 		<key>ios-arm64/SAMobileCapture.framework/Headers/SABiometricVerification.h</key>
@@ -1699,14 +1707,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CdCSmw6ws/P6I/TtV3EaLjPmMZxDoEYx2PpGk3d/OEc=
+			LJHo0huivkuZcai8ziYcCvsc3hLk6T147lxvQSmzS30=
 			</data>
 		</dict>
 		<key>ios-arm64/SAMobileCapture.framework/Headers/SAConfigManager.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			P7kgZj3hxXfb0gyvqcpbb7ScXVSjjs06GqQoIoszLJ0=
+			OtFXJGcmbz3g4pHN5GhlHIEy1oRRebTOCm/MwFReCuA=
 			</data>
 		</dict>
 		<key>ios-arm64/SAMobileCapture.framework/Headers/SAConnection.h</key>
@@ -1937,7 +1945,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			5UEsD8kAojpGr8kbLvCucYKZCKJhCMRp+u247sXv7cQ=
+			PfK5En4arp9LsrIvgkJspKpentjtuk/7/NuauewOdbM=
 			</data>
 		</dict>
 		<key>ios-arm64/SAMobileCapture.framework/Headers/SAFlowCreator.h</key>
@@ -2122,6 +2130,13 @@
 			jv/In6In/zo0eKIua2AQjNT1kyiaJs5wrvjg8zWWxtc=
 			</data>
 		</dict>
+		<key>ios-arm64/SAMobileCapture.framework/Headers/SASSLCertificates.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			ut6deUFK5yZZ3/oMJGb8gT+bH9wApQ5v4+6BSHmr5zQ=
+			</data>
+		</dict>
 		<key>ios-arm64/SAMobileCapture.framework/Headers/SAScanConfig.h</key>
 		<dict>
 			<key>hash2</key>
@@ -2252,7 +2267,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0+WQsHLcb46hzKgi6XIF/1AQKelKeq9m6Igg4SWWnZc=
+			kC0jdRfTcCdJpOWhGJKtBmG2Nm62/t1g0xhBsDt8+ak=
 			</data>
 		</dict>
 		<key>ios-arm64/SAMobileCapture.framework/Headers/SAVerificationResult.h</key>
@@ -2308,7 +2323,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bJL9XXvcAxJvoEKDKvmP2yRaQ3BYPwzxxW8J4UVx+XM=
+			7YxWc/pkwYzFuznYPRUTqgebzKOivLsXm6rf9dyN+A4=
 			</data>
 		</dict>
 		<key>ios-arm64/SAMobileCapture.framework/LatinOCRResources.bundle/Info.plist</key>
@@ -2378,7 +2393,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			nLnxZYjebAHmQJgMxCRz23GxoqmQ7WWu1dP+wM6dKpE=
+			6f0XV6Q0EtRVqW32KxxpWAh26F8ev5yCPqdPI3RAwHw=
 			</data>
 		</dict>
 		<key>ios-arm64/SAMobileCapture.framework/Modules/SAMobileCapture.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -2392,7 +2407,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			oKvf+cwC2JnEyRuC7nItCtkOzybvBmMOL1om8nalYTY=
+			+Ve92+0W4k+OAGhi48QXrtsJUUfUXV9xcKJsSdfGQio=
 			</data>
 		</dict>
 		<key>ios-arm64/SAMobileCapture.framework/Modules/SAMobileCapture.swiftmodule/arm64-apple-ios.swiftinterface</key>
@@ -2441,7 +2456,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Og9n3G4JGTEpWVn95mncr37mjR73X2ubK6kWcVJqgZU=
+			iMbAcajMeQqNdmhiHWKOm8uXUR2P7VolWwXFlY0SOz8=
 			</data>
 		</dict>
 		<key>ios-arm64/SAMobileCapture.framework/Shader.fsh</key>
@@ -2700,7 +2715,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			r5q0ipihF9godC4CMBeO6huDqi7CwNhvzIOD6/6PJZk=
+			Q1Pkyf3uRC5szf45Rl/3F02hpv5hefIJRo00cvoj9u0=
 			</data>
 		</dict>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/FBLPromises_Privacy.bundle/Info.plist</key>
@@ -2875,7 +2890,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zGIJ9QV6/aSKiV66wmx9AF/rc1vcDBZo0NSCaSXu7Mg=
+			rSzwXdIg9Je+kdCCGOF/znmK2F4Fi5OGDOnZvLECBtc=
 			</data>
 		</dict>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Headers/SABiometricVerification.h</key>
@@ -2952,14 +2967,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CdCSmw6ws/P6I/TtV3EaLjPmMZxDoEYx2PpGk3d/OEc=
+			LJHo0huivkuZcai8ziYcCvsc3hLk6T147lxvQSmzS30=
 			</data>
 		</dict>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Headers/SAConfigManager.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			P7kgZj3hxXfb0gyvqcpbb7ScXVSjjs06GqQoIoszLJ0=
+			OtFXJGcmbz3g4pHN5GhlHIEy1oRRebTOCm/MwFReCuA=
 			</data>
 		</dict>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Headers/SAConnection.h</key>
@@ -3190,7 +3205,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			5UEsD8kAojpGr8kbLvCucYKZCKJhCMRp+u247sXv7cQ=
+			PfK5En4arp9LsrIvgkJspKpentjtuk/7/NuauewOdbM=
 			</data>
 		</dict>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Headers/SAFlowCreator.h</key>
@@ -3375,6 +3390,13 @@
 			jv/In6In/zo0eKIua2AQjNT1kyiaJs5wrvjg8zWWxtc=
 			</data>
 		</dict>
+		<key>ios-x86_64-simulator/SAMobileCapture.framework/Headers/SASSLCertificates.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			ut6deUFK5yZZ3/oMJGb8gT+bH9wApQ5v4+6BSHmr5zQ=
+			</data>
+		</dict>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Headers/SAScanConfig.h</key>
 		<dict>
 			<key>hash2</key>
@@ -3505,7 +3527,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0+WQsHLcb46hzKgi6XIF/1AQKelKeq9m6Igg4SWWnZc=
+			kC0jdRfTcCdJpOWhGJKtBmG2Nm62/t1g0xhBsDt8+ak=
 			</data>
 		</dict>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Headers/SAVerificationResult.h</key>
@@ -3561,7 +3583,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			p21yQhegAPTVNio6MYTeGAL5uOyxvf4RkegBKgUKHoA=
+			irFub9KQQiMIy2JEKB5xYtbOSlMN+RLwgMqXTXnh3Cg=
 			</data>
 		</dict>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/LatinOCRResources.bundle/Info.plist</key>
@@ -3631,7 +3653,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			tUfDzPcxQGGz+tZl0PQ5eUsOLTyWdpb701PEpS/jUYY=
+			oTi+8gz9QxalZvk5S/npoN8tLoeNLjC4kDfOYR9RGtI=
 			</data>
 		</dict>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Modules/SAMobileCapture.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -3645,7 +3667,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			75Mde04GWCqyQ+CkN3dZWXV36LUQNL0C00S6aYIR/mY=
+			5yHb8MjNIJ/sdPXeif5b7ZhRqvfptlLKhLuvLCf64tE=
 			</data>
 		</dict>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Modules/SAMobileCapture.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
@@ -3694,7 +3716,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			vmpMADw7pz8me4xyBCk17Yy4dRFBJcitao2p5yLBxio=
+			CVXhMbgBWX+paK46PcZb7j43n125atXuxb9wR/prdjg=
 			</data>
 		</dict>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Shader.fsh</key>
@@ -3715,7 +3737,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			uQ1n+2Gnrop3OiSG2LTw9g/EkDr8wbHbmeMC8XuCBng=
+			MVeYHRJFlUjVbUJBMqpGCbK18HgRh5wZDbTCkHPGFsI=
 			</data>
 		</dict>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/bwcd.tflite</key>
