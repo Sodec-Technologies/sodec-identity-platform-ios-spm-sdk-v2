@@ -502,7 +502,7 @@
 		</data>
 		<key>ios-arm64/SAMobileCapture.framework/Info.plist</key>
 		<data>
-		Or87yBPNF3bF5FJYFCFxLGvkll0=
+		joAF2X8Y7OhL+utDr826026x6PA=
 		</data>
 		<key>ios-arm64/SAMobileCapture.framework/LatinOCRResources.bundle/Info.plist</key>
 		<data>
@@ -578,7 +578,7 @@
 		</data>
 		<key>ios-arm64/SAMobileCapture.framework/SAMobileCapture</key>
 		<data>
-		9q59fK4nW3eO6IoDZIiZ1mMQPMo=
+		098UPGdeuESNjRXXhwthY3bJyXQ=
 		</data>
 		<key>ios-arm64/SAMobileCapture.framework/Shader.fsh</key>
 		<data>
@@ -1222,7 +1222,7 @@
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Info.plist</key>
 		<data>
-		EfFVYZYRNtcNCHEYTazSN+M4W4E=
+		Qi54qG02bMxMlWf1l6hWp5gaSb4=
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/LatinOCRResources.bundle/Info.plist</key>
 		<data>
@@ -1298,7 +1298,7 @@
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/SAMobileCapture</key>
 		<data>
-		/garx9pQeFknPrwwsXtixSFyeFs=
+		wUeH+N2wMVVemYFOl1oQNW0oZxE=
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Shader.fsh</key>
 		<data>
@@ -1310,7 +1310,7 @@
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/_CodeSignature/CodeResources</key>
 		<data>
-		8h7GTQG2+zteqzikQahJg1NCWiA=
+		wiNO1F+rDSu6sshNGo0wlFXCp7E=
 		</data>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/bwcd.tflite</key>
 		<data>
@@ -2323,7 +2323,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			7YxWc/pkwYzFuznYPRUTqgebzKOivLsXm6rf9dyN+A4=
+			ytPH1Cbx42O3ldncTPz2E8QhQGBTlATzov5O6bI95uM=
 			</data>
 		</dict>
 		<key>ios-arm64/SAMobileCapture.framework/LatinOCRResources.bundle/Info.plist</key>
@@ -2456,7 +2456,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			iMbAcajMeQqNdmhiHWKOm8uXUR2P7VolWwXFlY0SOz8=
+			9e7qMOPLwb8bMG2s3KcX1qNw3wNoQ6yQTSb/BopjD4c=
 			</data>
 		</dict>
 		<key>ios-arm64/SAMobileCapture.framework/Shader.fsh</key>
@@ -3583,7 +3583,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			irFub9KQQiMIy2JEKB5xYtbOSlMN+RLwgMqXTXnh3Cg=
+			1jaIHTu1MDaxFtEI0xKCk+Zzcaabx6CExYC40bmO/II=
 			</data>
 		</dict>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/LatinOCRResources.bundle/Info.plist</key>
@@ -3716,7 +3716,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CVXhMbgBWX+paK46PcZb7j43n125atXuxb9wR/prdjg=
+			vQ7kfM50u1uE4Psv+ihTd0YgDVE3ItTMwWcg+rGGyIU=
 			</data>
 		</dict>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/Shader.fsh</key>
@@ -3737,7 +3737,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			MVeYHRJFlUjVbUJBMqpGCbK18HgRh5wZDbTCkHPGFsI=
+			GB9lKIQQzJyEDzRLclQD9+AKDO3KS2bBQBtdrfGlrYw=
 			</data>
 		</dict>
 		<key>ios-x86_64-simulator/SAMobileCapture.framework/bwcd.tflite</key>
