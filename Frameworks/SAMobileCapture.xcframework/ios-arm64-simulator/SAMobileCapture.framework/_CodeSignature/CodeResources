@@ -346,7 +346,7 @@
 		</data>
 		<key>Headers/SAMobileCapture-Swift.h</key>
 		<data>
-		VFFpuulEtIAa1srjqnuSg5X+0SU=
+		v76wu3XwaLyJG3HCpq2urwWtrmQ=
 		</data>
 		<key>Headers/SAMobileCapture.h</key>
 		<data>
@@ -502,7 +502,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		Qi54qG02bMxMlWf1l6hWp5gaSb4=
+		6EY+ddR5CLq9cDwT+4i6xt7bi/M=
 		</data>
 		<key>LatinOCRResources.bundle/Info.plist</key>
 		<data>
@@ -540,21 +540,21 @@
 		<data>
 		oYS7+p9yJEEy3UOE1YgjDNNbLAM=
 		</data>
-		<key>Modules/SAMobileCapture.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
+		<key>Modules/SAMobileCapture.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
 		GcNNftLxtZqxjRpvDl1J6YCPOL0=
 		</data>
-		<key>Modules/SAMobileCapture.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
+		<key>Modules/SAMobileCapture.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		uvoqnUKHyTDgevE9Wyd3b0z7VNc=
+		6nh6sgIsarvmCvTpaX+PDiqmuUY=
 		</data>
-		<key>Modules/SAMobileCapture.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
+		<key>Modules/SAMobileCapture.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		xyGZ2Z7dWZT7978TJmO6o1UdY5g=
+		OXP5l1kE55QCiMnOZiJfEh6h9PA=
 		</data>
-		<key>Modules/SAMobileCapture.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
+		<key>Modules/SAMobileCapture.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		uvoqnUKHyTDgevE9Wyd3b0z7VNc=
+		6nh6sgIsarvmCvTpaX+PDiqmuUY=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -1322,7 +1322,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ro6FRj9SySUYy5vOAB2kTtuuEW9gewHsX0HNFXyMR9c=
+			tG6rYrpVuYd5ScktzwFU5eAX2EWCv9UQbNFxXNsPQus=
 			</data>
 		</dict>
 		<key>Headers/SAMobileCapture.h</key>
@@ -1654,32 +1654,32 @@
 			DtYuT74PxcQJCuxHOxNuGI+ChZB2XAKDgjWNrds8y24=
 			</data>
 		</dict>
-		<key>Modules/SAMobileCapture.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
+		<key>Modules/SAMobileCapture.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
 			oTi+8gz9QxalZvk5S/npoN8tLoeNLjC4kDfOYR9RGtI=
 			</data>
 		</dict>
-		<key>Modules/SAMobileCapture.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
+		<key>Modules/SAMobileCapture.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6EYanrLERmZL2iw1c8bwsYt0PtnzvIvYE/hCCCcM1e4=
+			cJzbrsZEs1QOFaz1y0p16/aa+o19GLbXqLqTSA4kTbE=
 			</data>
 		</dict>
-		<key>Modules/SAMobileCapture.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
+		<key>Modules/SAMobileCapture.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5yHb8MjNIJ/sdPXeif5b7ZhRqvfptlLKhLuvLCf64tE=
+			1PNLDn2v5RS6204G5yXiOeV0erC8q8Gh4l+XnmTRm0M=
 			</data>
 		</dict>
-		<key>Modules/SAMobileCapture.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
+		<key>Modules/SAMobileCapture.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6EYanrLERmZL2iw1c8bwsYt0PtnzvIvYE/hCCCcM1e4=
+			cJzbrsZEs1QOFaz1y0p16/aa+o19GLbXqLqTSA4kTbE=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
